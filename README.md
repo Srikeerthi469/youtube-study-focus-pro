@@ -17,7 +17,7 @@ A lightweight Google Chrome extension built with Manifest V3 designed to elimina
 - Floating timer widget that can be moved anywhere on the screen.
 - Stays visible while watching educational content.
 
-### 📝Timestamped Lecture Notes**
+### 📝Timestamped Lecture Notes
 - Allows students to take notes while watching YouTube lectures.
 - Automatically captures the current video timestamp when adding a note.
 - Saves notes along with their corresponding timestamps.
