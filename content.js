@@ -459,3 +459,4 @@ if (document.body) {
 } else {
   document.addEventListener("DOMContentLoaded", injectLectureNotes, { once: true });
 }
+
