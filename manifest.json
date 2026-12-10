@@ -1,9 +1,13 @@
 {
   "manifest_version": 3,
   "name": "YouTube Study Focus Pro",
-  "version": "2.0",
-  "description": "Blocks YouTube feeds, shorts, and includes a built-in Pomodoro study timer.",
-  "permissions": ["storage", "alarms", "notifications"],
+  "version": "2.1",
+  "description": "Blocks YouTube feeds and Shorts, includes a Pomodoro study timer, and provides floating timestamped lecture notes.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications"
+  ],
   "icons": {
     "16": "icon.png",
     "48": "icon.png",
@@ -17,8 +21,12 @@
   },
   "content_scripts": [
     {
-      "matches": ["https://www.youtube.com/*"],
-      "js": ["content.js"],
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_start"
     }
   ]
